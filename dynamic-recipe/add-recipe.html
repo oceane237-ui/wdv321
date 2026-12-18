@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add a Recipe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Add a New Recipe</h1>
+        <p>Share your favorite recipes with everyone!</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="add-recipe.html">Add Recipe</a>
+    </nav>
+    <main class="form-main">
+        <section id="add-recipe-form">
+            <h2>Recipe Information</h2>
+     <form id="recipe-form">
+        <p id="form-error" class="error-message"></p>
+     <label for="recipe-name">Recipe Name:</label>
+     <input type="text" id="recipe-name" required>
+         <label for="recipe-image">Choose an Image:</label>
+         <select id="recipe-image" required>
+            <option value="">Select an image</option>
+              <option value="https://images.unsplash.com/photo-1551892374-ecf8754cf8b0">Spaghetti</option>
+              <option value="https://images.unsplash.com/photo-1512621776951-a57141f2eefd">Salad</option>
+            <option value="https://images.unsplash.com/photo-1528207776546-365bb710ee93">Pancakes</option>
+         </select>
+       <label for="servings">Number of Servings:</label>
+        <input type="number" id="servings" min="1" value="4" required>
+       <label for="prep-time">Preparation Time (minutes):</label>
+       <input type="number" id="prep-time" min="1" required>
+                <label for="cook-time">Cooking Time (minutes):</label>
+                <input type="number" id="cook-time" min="1" required>
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty" required>
+                    <option value="">Select difficulty</option>
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+                <h3>Ingredients</h3>
+                <div id="ingredients-container">
+                    <div class="ingredient-input">
+                        <input type="number" placeholder="Quantity" step="0.1" min="0.1" required>
+                        <input type="text" placeholder="Unit (cups, tbsp, etc.)">
+                        <input type="text" placeholder="Ingredient name" required>
+                    </div>
+                </div>
+                <button type="button" id="add_ingredient">
+                    + Add Ingredient
+                </button>
+                <h3>Cooking Instructions</h3>
+                <div id="instructions-container">
+                    <div class="instruction-input">
+                        <textarea placeholder="Enter Your Cooking Instruction" required></textarea>
+                    </div>
+                </div>
+                <button type="button" id="add_instruction">
+                    + Add Instruction
+                </button>
+                <button type="submit" class="submit-button">
+                    Save Recipe
+                </button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 My Recipe Collection</p>
+    </footer>
+    <script src="js/add-recipe.js"></script>
+</body>
+</html>

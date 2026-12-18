@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Recipe Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Recipe Collection</h1>
+        <p>Discover delicious recipes for every occasion!</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="add-recipe.html">Add Recipe</a>
+    </nav>
+    <main>
+        <section id="recipe-list">
+            <h2>Available Recipes</h2>
+            <div id="recipes-container">
+            </div>
+            <template id="recipe-template">
+        <div class="recipe-card">
+            <img class="recipe-image" src="" alt="">
+            <h3 class="recipe-name"></h3>
+            <p class="recipe-prep"></p>
+            <p class="recipe-cook"></p>
+            <p class="recipe-difficulty"></p>
+            <button type="button" class="view-recipe">
+                View Recipe
+            </button>
+        </div>
+    </template>
+
+        </section>
+        <section id="recipe-details">
+            <h2>Select a Recipe</h2>
+            <p>Choose a recipe to see what it contains.</p>
+        </section>
+        <template id="recipe-details-template">
+    <div class="selected-recipe">
+        <h2 class="detail-name"></h2>
+        <img class="detail-image" src="" alt="">
+        <div class="serving-controls">
+    <p>Servings: <span class="detail-servings"></span></p>
+
+    <button type="button" class="decrease-servings">-</button>
+    <button type="button" class="increase-servings">+</button>
+</div>
+        <p class="detail-prep"></p>
+        <p class="detail-cook"></p>
+        <p class="detail-difficulty"></p>
+        <h3>Ingredients</h3>
+        <button type="button" class="ingredients-toggle">
+            Show / Hide Ingredients
+        </button>
+        <ul class="ingredients-list"></ul>
+        <h3>Cooking Instructions</h3>
+        <button type="button" class="instructions-toggle">
+            Show / Hide Instructions
+        </button>
+        <ol class="instructions-list"></ol>
+
+    </div>
+</template>
+    </main>
+    <footer>
+        <p>&copy; 2026 My Recipe Collection</p>
+    </footer>
+    <script src="js/recipes.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
